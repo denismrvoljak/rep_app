@@ -4,6 +4,8 @@
 
 Minimalistic workout tracker. Built with Rails 8 + PostgreSQL.
 
+> 📱 There's also a native iPhone version in [`ios/`](ios/README.md) (SwiftUI, data stays on the phone).
+
 ## Setup
 
 ```bash

@@ -35,3 +35,8 @@
 
 # macOS
 .DS_Store
+
+# Xcode (ios/)
+xcuserdata/
+*.xcuserstate
+ios/DerivedData/

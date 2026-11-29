@@ -1,0 +1,7566 @@
+{
+ "version": 1,
+ "exercises": [
+  {
+   "name": "Bench Press",
+   "category": "chest",
+   "track": "strength"
+  },
+  {
+   "name": "Dumbbell Bench Press",
+   "category": "chest",
+   "track": "strength"
+  },
+  {
+   "name": "Incline Dumbbell Press",
+   "category": "chest",
+   "track": "strength"
+  },
+  {
+   "name": "Chest Press Machine",
+   "category": "chest",
+   "track": "strength"
+  },
+  {
+   "name": "Pec Fly Machine",
+   "category": "chest",
+   "track": "strength"
+  },
+  {
+   "name": "Cable Fly",
+   "category": "chest",
+   "track": "strength"
+  },
+  {
+   "name": "Dumbbell Fly",
+   "category": "chest",
+   "track": "strength"
+  },
+  {
+   "name": "Dip",
+   "category": "chest",
+   "track": "strength"
+  },
+  {
+   "name": "Ring Dip",
+   "category": "chest",
+   "track": "strength"
+  },
+  {
+   "name": "Push-up",
+   "category": "chest",
+   "track": "strength"
+  },
+  {
+   "name": "Scapula Push-up",
+   "category": "chest",
+   "track": "strength"
+  },
+  {
+   "name": "Pull-up",
+   "category": "back",
+   "track": "strength"
+  },
+  {
+   "name": "Chin-up",
+   "category": "back",
+   "track": "strength"
+  },
+  {
+   "name": "Ring Pull-up",
+   "category": "back",
+   "track": "strength"
+  },
+  {
+   "name": "Assisted Pull-up Machine",
+   "category": "back",
+   "track": "strength"
+  },
+  {
+   "name": "Barbell Row",
+   "category": "back",
+   "track": "strength"
+  },
+  {
+   "name": "Seated Cable Row",
+   "category": "back",
+   "track": "strength"
+  },
+  {
+   "name": "Chest Supported Row",
+   "category": "back",
+   "track": "strength"
+  },
+  {
+   "name": "Lat Pulldown",
+   "category": "back",
+   "track": "strength"
+  },
+  {
+   "name": "Straight-Arm Pulldown",
+   "category": "back",
+   "track": "strength"
+  },
+  {
+   "name": "Face Pull",
+   "category": "shoulders",
+   "track": "strength"
+  },
+  {
+   "name": "Deadlift",
+   "category": "back",
+   "track": "strength"
+  },
+  {
+   "name": "Wide Deadlift",
+   "category": "back",
+   "track": "strength"
+  },
+  {
+   "name": "Back Extension",
+   "category": "core",
+   "track": "strength"
+  },
+  {
+   "name": "Side Back Extension",
+   "category": "core",
+   "track": "strength"
+  },
+  {
+   "name": "Dead Hang",
+   "category": "back",
+   "track": "time"
+  },
+  {
+   "name": "Shoulder Press",
+   "category": "shoulders",
+   "track": "strength"
+  },
+  {
+   "name": "Lateral Raise",
+   "category": "shoulders",
+   "track": "strength"
+  },
+  {
+   "name": "Rear Delt Fly",
+   "category": "shoulders",
+   "track": "strength"
+  },
+  {
+   "name": "Katana Pull",
+   "category": "shoulders",
+   "track": "strength"
+  },
+  {
+   "name": "Plate Halo",
+   "category": "shoulders",
+   "track": "strength"
+  },
+  {
+   "name": "Front Raise",
+   "category": "shoulders",
+   "track": "strength"
+  },
+  {
+   "name": "Upright Row",
+   "category": "shoulders",
+   "track": "strength"
+  },
+  {
+   "name": "Shoulder Rehab",
+   "category": "mobility",
+   "track": "strength"
+  },
+  {
+   "name": "Turkish Get-up",
+   "category": "core",
+   "track": "strength"
+  },
+  {
+   "name": "Handstand",
+   "category": "mobility",
+   "track": "time"
+  },
+  {
+   "name": "Pike Pulse",
+   "category": "shoulders",
+   "track": "strength"
+  },
+  {
+   "name": "EZ Bar Curl",
+   "category": "arms",
+   "track": "strength"
+  },
+  {
+   "name": "Supported Curl",
+   "category": "arms",
+   "track": "strength"
+  },
+  {
+   "name": "Dumbbell Curl",
+   "category": "arms",
+   "track": "strength"
+  },
+  {
+   "name": "Barbell Curl",
+   "category": "arms",
+   "track": "strength"
+  },
+  {
+   "name": "Cable Curl",
+   "category": "arms",
+   "track": "strength"
+  },
+  {
+   "name": "Behind-the-Back Cable Curl",
+   "category": "arms",
+   "track": "strength"
+  },
+  {
+   "name": "Incline Rope Curl",
+   "category": "arms",
+   "track": "strength"
+  },
+  {
+   "name": "Hammer Curl",
+   "category": "arms",
+   "track": "strength"
+  },
+  {
+   "name": "Preacher Curl",
+   "category": "arms",
+   "track": "strength"
+  },
+  {
+   "name": "Wrist Curl",
+   "category": "arms",
+   "track": "strength"
+  },
+  {
+   "name": "Triceps Pushdown",
+   "category": "arms",
+   "track": "strength"
+  },
+  {
+   "name": "Single-Arm Triceps Pushdown",
+   "category": "arms",
+   "track": "strength"
+  },
+  {
+   "name": "Cross Triceps Extension",
+   "category": "arms",
+   "track": "strength"
+  },
+  {
+   "name": "Skull Crusher",
+   "category": "arms",
+   "track": "strength"
+  },
+  {
+   "name": "Pullover Skull Crusher",
+   "category": "arms",
+   "track": "strength"
+  },
+  {
+   "name": "Squat",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Front Squat",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Hex Bar Squat",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Reverse Squat",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Shrimp Squat",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Romanian Deadlift",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Dumbbell RDL",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Good Morning",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Hip Thrust",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Glute Bridge (Single Leg)",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Cable Hip Extension",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Lunge",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Reverse Deficit Lunge",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Split Squat",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Bulgarian Split Squat",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Step-up",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Calf Raise",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Leg Extension",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Leg Curl",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Hip Abduction",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Hip Adduction",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Kettlebell Swing",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Box Jump",
+   "category": "cardio",
+   "track": "strength"
+  },
+  {
+   "name": "Cable Pull-through",
+   "category": "legs",
+   "track": "strength"
+  },
+  {
+   "name": "Hanging Leg Raise",
+   "category": "core",
+   "track": "strength"
+  },
+  {
+   "name": "Plank",
+   "category": "core",
+   "track": "time"
+  },
+  {
+   "name": "Side Plank",
+   "category": "core",
+   "track": "time"
+  },
+  {
+   "name": "Copenhagen Plank",
+   "category": "core",
+   "track": "time"
+  },
+  {
+   "name": "Weighted Crunch",
+   "category": "core",
+   "track": "strength"
+  },
+  {
+   "name": "Plate Rotation",
+   "category": "core",
+   "track": "strength"
+  },
+  {
+   "name": "Knee Tuck Jump",
+   "category": "cardio",
+   "track": "strength"
+  },
+  {
+   "name": "Abs",
+   "category": "core",
+   "track": "strength"
+  },
+  {
+   "name": "Run",
+   "category": "cardio",
+   "track": "cardio"
+  },
+  {
+   "name": "Bike",
+   "category": "cardio",
+   "track": "cardio"
+  },
+  {
+   "name": "Stairmaster",
+   "category": "cardio",
+   "track": "cardio"
+  },
+  {
+   "name": "Sprints",
+   "category": "cardio",
+   "track": "cardio"
+  },
+  {
+   "name": "Plyometrics",
+   "category": "cardio",
+   "track": "cardio"
+  },
+  {
+   "name": "Bouldering",
+   "category": "cardio",
+   "track": "cardio"
+  },
+  {
+   "name": "Stretching",
+   "category": "mobility",
+   "track": "cardio"
+  },
+  {
+   "name": "Wrist Rehab",
+   "category": "mobility",
+   "track": "cardio"
+  },
+  {
+   "name": "Animal Flow",
+   "category": "mobility",
+   "track": "cardio"
+  },
+  {
+   "name": "Movement Practice",
+   "category": "mobility",
+   "track": "cardio"
+  }
+ ],
+ "workouts": [
+  {
+   "date": "2026-02-08",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Deadlift",
+     "groups": [
+      {
+       "weight": 70.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hanging Leg Raise",
+     "groups": [
+      {
+       "reps": 14,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Plank",
+     "groups": [
+      {
+       "seconds": 65,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Squat",
+     "groups": [],
+     "note": ""
+    },
+    {
+     "exercise": "Side Back Extension",
+     "groups": [
+      {
+       "weight": 5.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Back Extension",
+     "groups": [
+      {
+       "weight": 15.0,
+       "reps": 15,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-02-10",
+   "title": "Upper Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Pull-up",
+     "groups": [
+      {
+       "weight": 15.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Bench Press",
+     "groups": [
+      {
+       "weight": 80.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 26.0,
+       "reps": 5,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "EZ Bar Curl",
+     "groups": [
+      {
+       "weight": 30.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 75.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 64.0,
+       "reps": 5,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Curl",
+     "groups": [
+      {
+       "weight": 64.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Fly",
+     "groups": [
+      {
+       "weight": 18.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-02-11",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Squat",
+     "groups": [
+      {
+       "weight": 50.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Romanian Deadlift",
+     "groups": [
+      {
+       "weight": 70.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Calf Raise",
+     "groups": [
+      {
+       "weight": 80.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Good Morning",
+     "groups": [
+      {
+       "weight": 24.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hip Thrust",
+     "groups": [
+      {
+       "weight": 100.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-02-13",
+   "title": "Upper Push",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Bench Press",
+     "groups": [
+      {
+       "weight": 80.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "weight": 40.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 26.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Skull Crusher",
+     "groups": [
+      {
+       "weight": 18.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Supported Curl",
+     "groups": [
+      {
+       "weight": 18.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dumbbell Fly",
+     "groups": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-02-16",
+   "title": "Upper Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Pull-up",
+     "groups": [
+      {
+       "weight": 25.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 80.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "weight": 40.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "EZ Bar Curl",
+     "groups": [
+      {
+       "weight": 30.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 26.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Skull Crusher",
+     "groups": [
+      {
+       "weight": 18.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Supported Curl",
+     "groups": [
+      {
+       "weight": 18.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-02-18",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Run",
+     "groups": [
+      {
+       "meters": 1700.0,
+       "seconds": 600,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hanging Leg Raise",
+     "groups": [
+      {
+       "reps": 14,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lunge",
+     "groups": [
+      {
+       "weight": 25.0,
+       "reps": 20,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hip Thrust",
+     "groups": [
+      {
+       "weight": 100.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hex Bar Squat",
+     "groups": [
+      {
+       "weight": 87.6,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Calf Raise",
+     "groups": [
+      {
+       "weight": 100.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Back Extension",
+     "groups": [
+      {
+       "weight": 20.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Side Plank",
+     "groups": [
+      {
+       "seconds": 35,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-02-20",
+   "title": "Upper Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Bench Press",
+     "groups": [
+      {
+       "weight": 82.5,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Assisted Pull-up Machine",
+     "groups": [
+      {
+       "weight": 100.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "weight": 45.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": "6-8 reps"
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 82.5,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 28.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Skull Crusher",
+     "groups": [
+      {
+       "weight": 20.0,
+       "reps": 5,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Supported Curl",
+     "groups": [
+      {
+       "weight": 20.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-02-21",
+   "title": "Cardio & Mobility",
+   "notes": "Focused more on cardio and mobility.",
+   "entries": [
+    {
+     "exercise": "Run",
+     "groups": [
+      {
+       "meters": 1800.0,
+       "seconds": 600,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Box Jump",
+     "groups": [
+      {
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": "30 inch box?"
+    },
+    {
+     "exercise": "Plank",
+     "groups": [
+      {
+       "seconds": 65,
+       "sets": 3
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hex Bar Squat",
+     "groups": [
+      {
+       "weight": 70.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": "felt my lower back hurting, so i dropped down the weight"
+    },
+    {
+     "exercise": "Cable Hip Extension",
+     "groups": [
+      {
+       "weight": 23.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Stretching",
+     "groups": [
+      {
+       "seconds": 600,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-02-23",
+   "title": "Upper Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Pull-up",
+     "groups": [
+      {
+       "weight": 27.5,
+       "reps": 7,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 85.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Bench Press",
+     "groups": [
+      {
+       "weight": 82.5,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Seated Cable Row",
+     "groups": [
+      {
+       "weight": 79.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Face Pull",
+     "groups": [
+      {
+       "weight": 50.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "EZ Bar Curl",
+     "groups": [
+      {
+       "weight": 32.5,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 68.0,
+       "reps": 7,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Fly",
+     "groups": [
+      {
+       "weight": 14.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-02-25",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Run",
+     "groups": [
+      {
+       "meters": 1880.0,
+       "seconds": 600,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lunge",
+     "groups": [
+      {
+       "weight": 25.0,
+       "reps": 20,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Romanian Deadlift",
+     "groups": [
+      {
+       "weight": 60.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Calf Raise",
+     "groups": [
+      {
+       "weight": 100.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hanging Leg Raise",
+     "groups": [
+      {
+       "reps": 15,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Side Plank",
+     "groups": [
+      {
+       "seconds": 40,
+       "sets": 1
+      }
+     ],
+     "note": "each"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-27",
+   "title": "Upper Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Bench Press",
+     "groups": [
+      {
+       "weight": 85.0,
+       "reps": 5,
+       "sets": 1
+      }
+     ],
+     "note": "felt heavy, but managed to do 5 and 4 reps"
+    },
+    {
+     "exercise": "Pull-up",
+     "groups": [
+      {
+       "weight": 27.5,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "weight": 50.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 30,
+       "reps": 2,
+       "sets": 1
+      },
+      {
+       "weight": 28,
+       "reps": 4,
+       "sets": 1
+      }
+     ],
+     "note": "Could not push more than 2 at 30kg, maybe tired after bench"
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 80.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Skull Crusher",
+     "groups": [
+      {
+       "weight": 20.0,
+       "reps": 4,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Supported Curl",
+     "groups": [
+      {
+       "weight": 30.0,
+       "reps": 5,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-02-28",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Run",
+     "groups": [
+      {
+       "meters": 1880.0,
+       "seconds": 600,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Back Extension",
+     "groups": [
+      {
+       "weight": 20.0,
+       "reps": 12,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Side Back Extension",
+     "groups": [
+      {
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hex Bar Squat",
+     "groups": [
+      {
+       "weight": 90.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hip Thrust",
+     "groups": [
+      {
+       "weight": 105.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Hip Extension",
+     "groups": [
+      {
+       "weight": 32.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Stretching",
+     "groups": [
+      {
+       "seconds": 600,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-03-01",
+   "title": "Upper Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Pull-up",
+     "groups": [
+      {
+       "weight": 30.0,
+       "reps": 7,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 85.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Seated Cable Row",
+     "groups": [
+      {
+       "weight": 79.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Face Pull",
+     "groups": [
+      {
+       "weight": 50.0,
+       "reps": 12,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "EZ Bar Curl",
+     "groups": [
+      {
+       "weight": 32.5,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": "8-10 reps"
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 68.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Incline Dumbbell Press",
+     "groups": [
+      {
+       "weight": 26.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-03-03",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Hex Bar Squat",
+     "groups": [
+      {
+       "weight": 90.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Romanian Deadlift",
+     "groups": [
+      {
+       "weight": 70.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lunge",
+     "groups": [
+      {
+       "weight": 25.0,
+       "reps": 20,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Plank",
+     "groups": [
+      {
+       "seconds": 110,
+       "sets": 3
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Hip Extension",
+     "groups": [
+      {
+       "weight": 36.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": "both legs at the same time"
+    },
+    {
+     "exercise": "Back Extension",
+     "groups": [
+      {
+       "weight": 25.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Side Plank",
+     "groups": [
+      {
+       "seconds": 40,
+       "sets": 1
+      }
+     ],
+     "note": "each"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-04",
+   "title": "Upper Push",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Bench Press",
+     "groups": [
+      {
+       "weight": 87.5,
+       "reps": 4,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "weight": 50.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Fly",
+     "groups": [
+      {
+       "weight": 18.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 28.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 33.1,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": "73 lbs on the machine"
+    },
+    {
+     "exercise": "Supported Curl",
+     "groups": [
+      {
+       "weight": 20.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Katana Pull",
+     "groups": [
+      {
+       "weight": 12.7,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": "28 lbs on the machine"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-06",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Deadlift",
+     "groups": [
+      {
+       "weight": 70.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hanging Leg Raise",
+     "groups": [
+      {
+       "sets": 3,
+       "reps": 15
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Romanian Deadlift",
+     "groups": [
+      {
+       "weight": 70.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hex Bar Squat",
+     "groups": [
+      {
+       "weight": 90.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Back Extension",
+     "groups": [
+      {
+       "weight": 25.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Side Plank",
+     "groups": [
+      {
+       "seconds": 45,
+       "sets": 3
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Calf Raise",
+     "groups": [
+      {
+       "weight": 60,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": "+10kg resistance"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-07",
+   "title": "Upper Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Pull-up",
+     "groups": [
+      {
+       "weight": 32.5,
+       "reps": 5,
+       "sets": 1
+      }
+     ],
+     "note": "5-6 reps"
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 85.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Seated Cable Row",
+     "groups": [
+      {
+       "weight": 79.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Face Pull",
+     "groups": [
+      {
+       "weight": 54.0,
+       "reps": 12,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "EZ Bar Curl",
+     "groups": [
+      {
+       "weight": 35.0,
+       "reps": 7,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 73.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Fly",
+     "groups": [
+      {
+       "weight": 36.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-03-09",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Run",
+     "groups": [
+      {
+       "meters": 1940.0,
+       "seconds": 600,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hanging Leg Raise",
+     "groups": [
+      {
+       "reps": 15,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Split Squat",
+     "groups": [
+      {
+       "weight": 30.0,
+       "reps": 20,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hex Bar Squat",
+     "groups": [
+      {
+       "weight": 90.0,
+       "reps": 5,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hip Thrust",
+     "groups": [
+      {
+       "weight": 105.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Romanian Deadlift",
+     "groups": [
+      {
+       "weight": 70.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Side Back Extension",
+     "groups": [
+      {
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-03-11",
+   "title": "Upper Push",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Bench Press",
+     "groups": [
+      {
+       "weight": 87.5,
+       "reps": 3,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "weight": 50.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 28.0,
+       "reps": 7,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Fly",
+     "groups": [
+      {
+       "weight": 19.3,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Behind-the-Back Cable Curl",
+     "groups": [
+      {
+       "weight": 17.0,
+       "reps": 5,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 32.9,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": "72.5 lbs on the machine"
+    },
+    {
+     "exercise": "Katana Pull",
+     "groups": [
+      {
+       "weight": 14.5,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": "32 lbs on the machine"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-12",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Hip Thrust",
+     "groups": [
+      {
+       "weight": 115.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hex Bar Squat",
+     "groups": [
+      {
+       "weight": 90.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Bulgarian Split Squat",
+     "groups": [
+      {
+       "weight": 16.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Calf Raise",
+     "groups": [
+      {
+       "weight": 105.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Weighted Crunch",
+     "groups": [
+      {
+       "weight": 20.0,
+       "reps": 15,
+       "sets": 1
+      }
+     ],
+     "note": "plate"
+    },
+    {
+     "exercise": "Side Back Extension",
+     "groups": [
+      {
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-03-14",
+   "title": "Cardio & Mobility",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Stairmaster",
+     "groups": [
+      {
+       "seconds": 1200,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hanging Leg Raise",
+     "groups": [
+      {
+       "sets": 3,
+       "reps": 12
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-03-15",
+   "title": "Upper Pull",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Pull-up",
+     "groups": [
+      {
+       "weight": 32.5,
+       "reps": 7,
+       "sets": 1
+      },
+      {
+       "weight": 27.5,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": "backoff; 6-8 reps"
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 85.0,
+       "reps": 8,
+       "sets": 1
+      },
+      {
+       "weight": 80.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": "backoff"
+    },
+    {
+     "exercise": "Seated Cable Row",
+     "groups": [
+      {
+       "weight": 79.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Face Pull",
+     "groups": [
+      {
+       "weight": 26.1,
+       "reps": 12,
+       "sets": 1
+      }
+     ],
+     "note": "clean reps, slower eccentric; 57.5 lbs on the machine; 12-15 reps"
+    },
+    {
+     "exercise": "Behind-the-Back Cable Curl",
+     "groups": [
+      {
+       "weight": 17.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 32.9,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": "light maintenance; 72.5 lbs on the machine"
+    },
+    {
+     "exercise": "Cable Fly",
+     "groups": [
+      {
+       "weight": 19.3,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": "42.5 lbs on the machine; 8-10 reps"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-17",
+   "title": "Legs & Core",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Hex Bar Squat",
+     "groups": [
+      {
+       "weight": 92.5,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hip Thrust",
+     "groups": [
+      {
+       "weight": 117.5,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Romanian Deadlift",
+     "groups": [
+      {
+       "weight": 72.5,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Bulgarian Split Squat",
+     "groups": [
+      {
+       "weight": 16.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": "DB; 6-8 reps; each hand / leg"
+    },
+    {
+     "exercise": "Hanging Leg Raise",
+     "groups": [
+      {
+       "sets": 2,
+       "reps": 12
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Side Plank",
+     "groups": [
+      {
+       "seconds": 45,
+       "sets": 2
+      }
+     ],
+     "note": "each side"
+    },
+    {
+     "exercise": "Weighted Crunch",
+     "groups": [
+      {
+       "weight": 20.0,
+       "reps": 10,
+       "sets": 2
+      }
+     ],
+     "note": "plate"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-18",
+   "title": "Upper Push",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Bench Press",
+     "groups": [
+      {
+       "weight": 87.5,
+       "reps": 4,
+       "sets": 1
+      },
+      {
+       "weight": 82.5,
+       "reps": 5,
+       "sets": 1
+      }
+     ],
+     "note": "backoff"
+    },
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "weight": 52.5,
+       "reps": 4,
+       "sets": 1
+      },
+      {
+       "weight": 47.5,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": "felt too heavy, could do only 1 round; backoff"
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 28.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Pec Fly Machine",
+     "groups": [
+      {
+       "weight": 107.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": "one round"
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 32.9,
+       "reps": 7,
+       "sets": 1
+      }
+     ],
+     "note": "72.5 lbs on the machine; 7-9 reps"
+    },
+    {
+     "exercise": "Behind-the-Back Cable Curl",
+     "groups": [
+      {
+       "weight": 17.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": "6-8 reps; then optional backoff lighter for 10-12"
+    },
+    {
+     "exercise": "Katana Pull",
+     "groups": [
+      {
+       "weight": 14.5,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": "32 lbs on the machine; 10-12 reps"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-20",
+   "title": "Legs & Core",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Hex Bar Squat",
+     "groups": [
+      {
+       "weight": 95.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hip Thrust",
+     "groups": [
+      {
+       "weight": 120.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Romanian Deadlift",
+     "groups": [
+      {
+       "weight": 75.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Bulgarian Split Squat",
+     "groups": [
+      {
+       "weight": 17.5,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": "DB; each hand /leg for all working sets"
+    },
+    {
+     "exercise": "Hanging Leg Raise",
+     "groups": [
+      {
+       "reps": 15,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Calf Raise",
+     "groups": [
+      {
+       "weight": 60,
+       "reps": 10,
+       "sets": 6
+      }
+     ],
+     "note": "+10kg resistance"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-21",
+   "title": "Cardio",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Run",
+     "groups": [
+      {
+       "meters": 4000.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Supported Curl",
+     "groups": [
+      {
+       "weight": 30.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Side Back Extension",
+     "groups": [
+      {
+       "weight": 5.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Stretching",
+     "groups": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-03-22",
+   "title": "Upper Pull",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Pull-up",
+     "groups": [
+      {
+       "weight": 32.5,
+       "reps": 7,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 85.0,
+       "reps": 8,
+       "sets": 1
+      },
+      {
+       "weight": 80.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": "backoff"
+    },
+    {
+     "exercise": "Seated Cable Row",
+     "groups": [
+      {
+       "weight": 86.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Face Pull",
+     "groups": [
+      {
+       "weight": 26.8,
+       "reps": 12,
+       "sets": 1
+      }
+     ],
+     "note": "clean reps, slower eccentric; 59 lbs on the machine"
+    },
+    {
+     "exercise": "Supported Curl",
+     "groups": [
+      {
+       "weight": 20.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 32.9,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": "light maintenance; 72.5 lbs on the machine"
+    },
+    {
+     "exercise": "Cable Fly",
+     "groups": [
+      {
+       "weight": 19.3,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": "42.5 lbs on the machine"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-24",
+   "title": "Legs & Core",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Hex Bar Squat",
+     "groups": [
+      {
+       "weight": 95.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Pull-through",
+     "groups": [
+      {
+       "weight": 120.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Romanian Deadlift",
+     "groups": [
+      {
+       "weight": 75.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Step-up",
+     "groups": [
+      {
+       "reps": 7,
+       "sets": 1
+      }
+     ],
+     "note": "24 inch box"
+    },
+    {
+     "exercise": "Hanging Leg Raise",
+     "groups": [
+      {
+       "reps": 15,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Weighted Crunch",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Calf Raise",
+     "groups": [
+      {
+       "weight": 90.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Hip Extension",
+     "groups": [
+      {
+       "weight": 36.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-03-25",
+   "title": "Upper Push",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Bench Press",
+     "groups": [
+      {
+       "reps": 4,
+       "weight": 87.5,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 30,
+       "reps": 2,
+       "sets": 1
+      },
+      {
+       "weight": 28,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "weight": 50.0,
+       "reps": 5,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Fly",
+     "groups": [
+      {
+       "weight": 12.0,
+       "reps": 12,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 18.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lat Pulldown",
+     "groups": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-03-27",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Hex Bar Squat",
+     "groups": [
+      {
+       "weight": 100.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Leg Curl",
+     "groups": [
+      {
+       "weight": 28.0,
+       "reps": 15,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hanging Leg Raise",
+     "groups": [
+      {
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Back Extension",
+     "groups": [
+      {
+       "weight": 20.0,
+       "reps": 15,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Side Plank",
+     "groups": [
+      {
+       "seconds": 45,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Stretching",
+     "groups": [
+      {
+       "seconds": 600,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-03-29",
+   "title": "Upper Pull",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Lat Pulldown",
+     "groups": [
+      {
+       "weight": 80.0,
+       "reps": 12,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Seated Cable Row",
+     "groups": [
+      {
+       "weight": 80.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 80,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Face Pull",
+     "groups": [],
+     "note": ""
+    },
+    {
+     "exercise": "Incline Dumbbell Press",
+     "groups": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-04-01",
+   "title": "Upper Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Push-up",
+     "groups": [
+      {
+       "reps": 100,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Pull-up",
+     "groups": [
+      {
+       "reps": 50,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "reps": 100,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [],
+     "note": ""
+    },
+    {
+     "exercise": "Lateral Raise",
+     "groups": [
+      {
+       "weight": 14.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [],
+     "note": ""
+    },
+    {
+     "exercise": "Barbell Curl",
+     "groups": [
+      {
+       "weight": 30.0,
+       "reps": 12,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-04-03",
+   "title": "Cardio & Mobility",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Run",
+     "groups": [
+      {
+       "meters": 6000.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-04-04",
+   "title": "Upper Pull",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Lat Pulldown",
+     "groups": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-04-14",
+   "title": "Upper Pull",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Pull-up",
+     "groups": [
+      {
+       "weight": 35.0,
+       "reps": 7,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "weight": 50.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 80.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lat Pulldown",
+     "groups": [
+      {
+       "weight": 50.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "EZ Bar Curl",
+     "groups": [
+      {
+       "weight": 35.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hammer Curl",
+     "groups": [
+      {
+       "weight": 20.0,
+       "reps": 7,
+       "sets": 1
+      }
+     ],
+     "note": "each hand"
+    },
+    {
+     "exercise": "Wrist Curl",
+     "groups": [
+      {
+       "weight": 10.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-04-15",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Step-up",
+     "groups": [
+      {
+       "reps": 7,
+       "sets": 1
+      }
+     ],
+     "note": "24 inch box"
+    },
+    {
+     "exercise": "Hex Bar Squat",
+     "groups": [
+      {
+       "weight": 105.0,
+       "reps": 5,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Hip Extension",
+     "groups": [
+      {
+       "weight": 45.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Back Extension",
+     "groups": [
+      {
+       "weight": 25.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Stretching",
+     "groups": [
+      {
+       "seconds": 600,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-04-17",
+   "title": "Upper Push",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Bench Press",
+     "groups": [
+      {
+       "weight": 90.0,
+       "reps": 3,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Fly",
+     "groups": [
+      {
+       "weight": 38.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": "each arm"
+    },
+    {
+     "exercise": "Dumbbell Bench Press",
+     "groups": [
+      {
+       "weight": 28.0,
+       "reps": 4,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Seated Cable Row",
+     "groups": [
+      {
+       "weight": 79.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lateral Raise",
+     "groups": [
+      {
+       "weight": 18.0,
+       "reps": 9,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Katana Pull",
+     "groups": [
+      {
+       "weight": 27.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 54.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": "proper form"
+    }
+   ]
+  },
+  {
+   "date": "2026-04-18",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Lunge",
+     "groups": [
+      {
+       "weight": 25.0,
+       "reps": 20,
+       "sets": 1
+      }
+     ],
+     "note": "sand bag"
+    },
+    {
+     "exercise": "Hanging Leg Raise",
+     "groups": [
+      {
+       "reps": 12,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Romanian Deadlift",
+     "groups": [
+      {
+       "weight": 70.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hip Thrust",
+     "groups": [
+      {
+       "weight": 110.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-04-20",
+   "title": "Upper Pull",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Lat Pulldown",
+     "groups": [
+      {
+       "weight": 93.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 80.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lat Pulldown",
+     "groups": [
+      {
+       "weight": 54.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Behind-the-Back Cable Curl",
+     "groups": [
+      {
+       "weight": 17.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "EZ Bar Curl",
+     "groups": [
+      {
+       "weight": 30.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Wrist Curl",
+     "groups": [
+      {
+       "weight": 10.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-04-22",
+   "title": "Upper Push",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Bench Press",
+     "groups": [
+      {
+       "weight": 90.0,
+       "reps": 4,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Pull-up",
+     "groups": [
+      {
+       "weight": 35.0,
+       "reps": 4,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "weight": 50.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 26.0,
+       "reps": 7,
+       "sets": 1
+      }
+     ],
+     "note": "dumbells"
+    },
+    {
+     "exercise": "Rear Delt Fly",
+     "groups": [
+      {
+       "weight": 66.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lateral Raise",
+     "groups": [
+      {
+       "weight": 18.0,
+       "reps": 9,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-04-25",
+   "title": "Upper Pull",
+   "notes": "Upper pull focused, lighter workout focused on technique because my shoulder hurts, also knee has pain and overall body tireness.",
+   "entries": [
+    {
+     "exercise": "Pull-up",
+     "groups": [
+      {
+       "weight": 15.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Deadlift",
+     "groups": [
+      {
+       "weight": 90.0,
+       "reps": 4,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Seated Cable Row",
+     "groups": [
+      {
+       "weight": 73.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Incline Dumbbell Press",
+     "groups": [
+      {
+       "weight": 28.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dumbbell Curl",
+     "groups": [],
+     "note": ""
+    },
+    {
+     "exercise": "Wrist Curl",
+     "groups": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-04-29",
+   "title": "Upper Push",
+   "notes": "Shoulder still hurts a bit, so i focused on really good form and going slow.",
+   "entries": [
+    {
+     "exercise": "Dumbbell Bench Press",
+     "groups": [
+      {
+       "weight": 30.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lateral Raise",
+     "groups": [
+      {
+       "weight": 14.0,
+       "reps": 12,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 26.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "weight": 35.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Skull Crusher",
+     "groups": [
+      {
+       "weight": 18.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 70.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dumbbell Curl",
+     "groups": [
+      {
+       "weight": 22.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": "each side"
+    },
+    {
+     "exercise": "Pec Fly Machine",
+     "groups": [
+      {
+       "weight": 107.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-04-30",
+   "title": "Lower Body & Core",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Good Morning",
+     "groups": [
+      {
+       "weight": 22.5,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Plank",
+     "groups": [
+      {
+       "seconds": 70,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Back Extension",
+     "groups": [
+      {
+       "weight": 20.0,
+       "reps": 15,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Side Back Extension",
+     "groups": [
+      {
+       "weight": 10.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Hip Extension",
+     "groups": [
+      {
+       "weight": 45.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hex Bar Squat",
+     "groups": [
+      {
+       "weight": 70.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-05-01",
+   "title": "Cardio & Mobility",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Bouldering",
+     "groups": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-05-03",
+   "title": "Upper Body",
+   "notes": "Shoulder still hurts a bit, so I will be focusing on bicep triceps for now.",
+   "entries": [
+    {
+     "exercise": "Run",
+     "groups": [
+      {
+       "meters": 4000.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 54.0,
+       "reps": 7,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Curl",
+     "groups": [
+      {
+       "weight": 64.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Skull Crusher",
+     "groups": [],
+     "note": ""
+    },
+    {
+     "exercise": "Supported Curl",
+     "groups": [],
+     "note": ""
+    },
+    {
+     "exercise": "Stretching",
+     "groups": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-05-05",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Hex Bar Squat",
+     "groups": [
+      {
+       "weight": 100.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Leg Extension",
+     "groups": [
+      {
+       "weight": 79.0,
+       "reps": 7,
+       "sets": 1
+      }
+     ],
+     "note": "shins hurt"
+    },
+    {
+     "exercise": "Leg Curl",
+     "groups": [
+      {
+       "weight": 54.0,
+       "reps": 7,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hip Thrust",
+     "groups": [
+      {
+       "weight": 100.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Reverse Squat",
+     "groups": [
+      {
+       "weight": 55.0,
+       "reps": 7,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-05-08",
+   "title": "Stadium Training",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Plyometrics",
+     "groups": [
+      {
+       "seconds": 600,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Sprints",
+     "groups": [
+      {
+       "meters": 100,
+       "sets": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Animal Flow",
+     "groups": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-05-09",
+   "title": "Cardio & Mobility",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Movement Practice",
+     "groups": [],
+     "note": "Handstands"
+    }
+   ]
+  },
+  {
+   "date": "2026-05-10",
+   "title": "Upper Pull",
+   "notes": "Trying to find exercises that dont hurt my shoulder.",
+   "entries": [
+    {
+     "exercise": "Wrist Rehab",
+     "groups": [
+      {
+       "seconds": 600,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dead Hang",
+     "groups": [],
+     "note": "hurts"
+    },
+    {
+     "exercise": "Behind-the-Back Cable Curl",
+     "groups": [],
+     "note": "hurts"
+    },
+    {
+     "exercise": "Lat Pulldown",
+     "groups": [
+      {
+       "weight": 86.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Shoulder Rehab",
+     "groups": [
+      {
+       "weight": 5.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Plate Halo",
+     "groups": [],
+     "note": ""
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 60.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Seated Cable Row",
+     "groups": [
+      {
+       "weight": 79.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Supported Curl",
+     "groups": [
+      {
+       "weight": 30.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-05-12",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Shrimp Squat",
+     "groups": [
+      {
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": "each leg"
+    },
+    {
+     "exercise": "Good Morning",
+     "groups": [
+      {
+       "weight": 22.5,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Kettlebell Swing",
+     "groups": [
+      {
+       "weight": 28.0,
+       "reps": 15,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hex Bar Squat",
+     "groups": [
+      {
+       "weight": 95.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Back Extension",
+     "groups": [
+      {
+       "weight": 28.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Handstand",
+     "groups": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-05-15",
+   "title": "Upper Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Wrist Rehab",
+     "groups": [],
+     "note": ""
+    },
+    {
+     "exercise": "Good Morning",
+     "groups": [
+      {
+       "weight": 24.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Step-up",
+     "groups": [
+      {
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Box Jump",
+     "groups": [
+      {
+       "reps": 10,
+       "weight": 30.0,
+       "sets": 1
+      }
+     ],
+     "note": "inch bo x"
+    },
+    {
+     "exercise": "Reverse Squat",
+     "groups": [
+      {
+       "weight": 55.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Handstand",
+     "groups": [],
+     "note": ""
+    },
+    {
+     "exercise": "Abs",
+     "groups": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-05-24",
+   "title": "Full Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Bike",
+     "groups": [
+      {
+       "seconds": 480,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Glute Bridge (Single Leg)",
+     "groups": [
+      {
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Back Extension",
+     "groups": [],
+     "note": "too painful"
+    },
+    {
+     "exercise": "Leg Curl",
+     "groups": [
+      {
+       "weight": 4.5,
+       "sets": 3,
+       "reps": 12
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Calf Raise",
+     "groups": [
+      {
+       "sets": 3,
+       "reps": 15
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Ring Pull-up",
+     "groups": [
+      {
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dumbbell Curl",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 3,
+       "reps": 16
+      }
+     ],
+     "note": "dumbbell"
+    },
+    {
+     "exercise": "Chest Supported Row",
+     "groups": [
+      {
+       "weight": 50.0,
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": "free weights"
+    },
+    {
+     "exercise": "Straight-Arm Pulldown",
+     "groups": [
+      {
+       "weight": 45.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-05-26",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Bike",
+     "groups": [
+      {
+       "seconds": 480,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Glute Bridge (Single Leg)",
+     "groups": [
+      {
+       "sets": 3,
+       "reps": 12
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Leg Curl",
+     "groups": [
+      {
+       "weight": 11.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Reverse Squat",
+     "groups": [
+      {
+       "weight": 27.0,
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Calf Raise",
+     "groups": [
+      {
+       "weight": 32.0,
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Romanian Deadlift",
+     "groups": [
+      {
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": "no weight"
+    }
+   ]
+  },
+  {
+   "date": "2026-05-27",
+   "title": "Light Push",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dumbbell Bench Press",
+     "groups": [
+      {
+       "weight": 24.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lateral Raise",
+     "groups": [
+      {
+       "weight": 9.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 36.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Pec Fly Machine",
+     "groups": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-05-29",
+   "title": "Hamstring Recovery",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Bike",
+     "groups": [
+      {
+       "seconds": 480,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Glute Bridge (Single Leg)",
+     "groups": [
+      {
+       "sets": 2,
+       "reps": 12
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Leg Curl",
+     "groups": [
+      {
+       "weight": 18.0,
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dumbbell RDL",
+     "groups": [
+      {
+       "weight": 10.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": "dumbells"
+    },
+    {
+     "exercise": "Hip Thrust",
+     "groups": [
+      {
+       "weight": 110.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Leg Extension",
+     "groups": [
+      {
+       "weight": 25.0,
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Preacher Curl",
+     "groups": [
+      {
+       "weight": 25.0,
+       "sets": 3,
+       "reps": 7
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-05-30",
+   "title": "Upper Pull",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Ring Pull-up",
+     "groups": [
+      {
+       "weight": 15.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Seated Cable Row",
+     "groups": [
+      {
+       "weight": 73.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Straight-Arm Pulldown",
+     "groups": [
+      {
+       "weight": 41.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Straight-Arm Pulldown",
+     "groups": [
+      {
+       "weight": 36.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 60.0,
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-06-01",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Bike",
+     "groups": [
+      {
+       "seconds": 480,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hanging Leg Raise",
+     "groups": [
+      {
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Back Extension",
+     "groups": [
+      {
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": "hand support"
+    },
+    {
+     "exercise": "Plate Rotation",
+     "groups": [
+      {
+       "weight": 20.0,
+       "reps": 20,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Leg Curl",
+     "groups": [
+      {
+       "weight": 18.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hex Bar Squat",
+     "groups": [
+      {
+       "weight": 90.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Supported Curl",
+     "groups": [
+      {
+       "weight": 30.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Calf Raise",
+     "groups": [
+      {
+       "weight": 70.0,
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-06-02",
+   "title": "Upper Push",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Dumbbell Bench Press",
+     "groups": [
+      {
+       "weight": 26.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Pec Fly Machine",
+     "groups": [
+      {
+       "weight": 92.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "weight": 25.0,
+       "reps": 7,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lateral Raise",
+     "groups": [
+      {
+       "weight": 14.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 45.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-06-04",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Bike",
+     "groups": [
+      {
+       "seconds": 420,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dumbbell RDL",
+     "groups": [
+      {
+       "weight": 14.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": "poor range of motion, hurts when i go deeper in the hinge movement; dumbells"
+    },
+    {
+     "exercise": "Leg Curl",
+     "groups": [
+      {
+       "weight": 20.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Reverse Squat",
+     "groups": [
+      {
+       "weight": 45.0,
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Curl",
+     "groups": [
+      {
+       "weight": 56.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hanging Leg Raise",
+     "groups": [
+      {
+       "sets": 1,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Plank",
+     "groups": [
+      {
+       "seconds": 60,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hanging Leg Raise",
+     "groups": [
+      {
+       "reps": 20,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Weighted Crunch",
+     "groups": [
+      {
+       "weight": 25.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": "plate"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-06",
+   "title": "Upper Pull",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Ring Pull-up",
+     "groups": [
+      {
+       "weight": 15.0,
+       "sets": 3,
+       "reps": 9
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Seated Cable Row",
+     "groups": [
+      {
+       "weight": 73.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Straight-Arm Pulldown",
+     "groups": [
+      {
+       "weight": 41.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Straight-Arm Pulldown",
+     "groups": [
+      {
+       "weight": 36.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 60.0,
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-06-08",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Bike",
+     "groups": [
+      {
+       "seconds": 300,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Back Extension",
+     "groups": [
+      {
+       "sets": 3,
+       "reps": 6
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Side Back Extension",
+     "groups": [
+      {
+       "sets": 3,
+       "reps": 6
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hip Thrust",
+     "groups": [
+      {
+       "weight": 110.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Step-up",
+     "groups": [
+      {
+       "sets": 3,
+       "reps": 6
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Leg Curl",
+     "groups": [
+      {
+       "weight": 22.6,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-06-10",
+   "title": "Upper Push",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "weight": 30.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": "shoulder pain feeling better; Im focusing on controlled movements"
+    },
+    {
+     "exercise": "Dumbbell Bench Press",
+     "groups": [
+      {
+       "weight": 26.0,
+       "sets": 3,
+       "reps": 7
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Pec Fly Machine",
+     "groups": [
+      {
+       "weight": 93.0,
+       "sets": 3,
+       "reps": 6
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lateral Raise",
+     "groups": [
+      {
+       "weight": 11.0,
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 45.0,
+       "sets": 3,
+       "reps": 7
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 3,
+       "reps": 6
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-06-13",
+   "title": "Upper Pull",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Ring Pull-up",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Deadlift",
+     "groups": [
+      {
+       "weight": 60.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 65.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Supported Curl",
+     "groups": [
+      {
+       "weight": 30.0,
+       "sets": 3,
+       "reps": 6
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Straight-Arm Pulldown",
+     "groups": [
+      {
+       "weight": 47.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Seated Cable Row",
+     "groups": [
+      {
+       "weight": 66.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Curl",
+     "groups": [
+      {
+       "weight": 10.0,
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-06-14",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Back Extension",
+     "groups": [
+      {
+       "weight": 5.0,
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Side Back Extension",
+     "groups": [
+      {
+       "sets": 3,
+       "reps": 9
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Weighted Crunch",
+     "groups": [
+      {
+       "weight": 15.0,
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hanging Leg Raise",
+     "groups": [
+      {
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Step-up",
+     "groups": [
+      {
+       "sets": 3,
+       "reps": 6
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Leg Curl",
+     "groups": [
+      {
+       "weight": 25.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hip Abduction",
+     "groups": [
+      {
+       "weight": 45.0,
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hip Adduction",
+     "groups": [
+      {
+       "weight": 45.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Romanian Deadlift",
+     "groups": [
+      {
+       "weight": 50,
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": "30kg + bar"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-16",
+   "title": "Upper Push",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "weight": 35.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": "shoulder pain feeling better; Im focusing on controlled movements"
+    },
+    {
+     "exercise": "Dumbbell Bench Press",
+     "groups": [
+      {
+       "weight": 26.0,
+       "sets": 3,
+       "reps": 7
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Fly",
+     "groups": [
+      {
+       "weight": 18.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lateral Raise",
+     "groups": [
+      {
+       "weight": 11.0,
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 45.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Front Raise",
+     "groups": [
+      {
+       "reps": 6,
+       "weight": 20.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with barbell (chest to bench)"
+    },
+    {
+     "exercise": "Upright Row",
+     "groups": [
+      {
+       "reps": 10,
+       "weight": 20.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with barbell (chest to bench)"
+    },
+    {
+     "exercise": "Skull Crusher",
+     "groups": [
+      {
+       "reps": 6,
+       "weight": 20.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with barbell (chest to bench)"
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "reps": 5,
+       "weight": 20.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with barbell (chest to bench)"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-17",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Back Extension",
+     "groups": [
+      {
+       "weight": 10.0,
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dumbbell RDL",
+     "groups": [
+      {
+       "weight": 32.0,
+       "reps": 6,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Leg Curl",
+     "groups": [
+      {
+       "weight": 27.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hip Adduction",
+     "groups": [
+      {
+       "weight": 45.0,
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hip Abduction",
+     "groups": [
+      {
+       "weight": 45.0,
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hip Thrust",
+     "groups": [
+      {
+       "weight": 110.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-06-19",
+   "title": "Home Gym",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Pull-up",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 3,
+       "reps": 7
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Chin-up",
+     "groups": [
+      {
+       "weight": 10.0,
+       "sets": 4,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Curl",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-06-20",
+   "title": "Cardio & Mobility",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Plyometrics",
+     "groups": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-06-21",
+   "title": "Home Gym",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "weight": 40.0,
+       "sets": 4,
+       "reps": 6
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 26.0,
+       "sets": 4,
+       "reps": 7
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dumbbell Bench Press",
+     "groups": [
+      {
+       "weight": 26.0,
+       "sets": 4,
+       "reps": 7
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Front Raise",
+     "groups": [
+      {
+       "reps": 6,
+       "weight": 14.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with EZ bar (chest to bench)"
+    },
+    {
+     "exercise": "Upright Row",
+     "groups": [
+      {
+       "reps": 10,
+       "weight": 14.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with EZ bar (chest to bench)"
+    },
+    {
+     "exercise": "Skull Crusher",
+     "groups": [
+      {
+       "reps": 6,
+       "weight": 14.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with EZ bar (chest to bench)"
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "reps": 5,
+       "weight": 14.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with EZ bar (chest to bench)"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-22",
+   "title": "Cardio & Mobility",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Plyometrics",
+     "groups": [
+      {
+       "seconds": 2400,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-06-24",
+   "title": "Home Gym",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Pull-up",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 4,
+       "reps": 7
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lat Pulldown",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 3,
+       "reps": 9
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Chin-up",
+     "groups": [
+      {
+       "weight": 10.0,
+       "sets": 4,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Curl",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 4,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-06-25",
+   "title": "Home Gym",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Front Raise",
+     "groups": [
+      {
+       "reps": 6,
+       "weight": 14.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with EZ bar (chest to bench)"
+    },
+    {
+     "exercise": "Upright Row",
+     "groups": [
+      {
+       "reps": 10,
+       "weight": 14.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with EZ bar (chest to bench)"
+    },
+    {
+     "exercise": "Skull Crusher",
+     "groups": [
+      {
+       "reps": 6,
+       "weight": 14.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with EZ bar (chest to bench)"
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "reps": 5,
+       "weight": 14.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with EZ bar (chest to bench)"
+    },
+    {
+     "exercise": "Ring Dip",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 4,
+       "reps": 6
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 26.0,
+       "sets": 4,
+       "reps": 7
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dumbbell Bench Press",
+     "groups": [
+      {
+       "weight": 28.0,
+       "sets": 4,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-06-26",
+   "title": "Plyometrics",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Kettlebell Swing",
+     "groups": [],
+     "note": ""
+    },
+    {
+     "exercise": "Plyometrics",
+     "groups": [],
+     "note": ""
+    },
+    {
+     "exercise": "Plyometrics",
+     "groups": [],
+     "note": ""
+    },
+    {
+     "exercise": "Sprints",
+     "groups": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-06-28",
+   "title": "Home Gym",
+   "notes": "Dated 'june 25' in the original log (second entry).",
+   "entries": [
+    {
+     "exercise": "Front Raise",
+     "groups": [
+      {
+       "reps": 8,
+       "weight": 16.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with EZ bar (chest to bench)"
+    },
+    {
+     "exercise": "Upright Row",
+     "groups": [
+      {
+       "reps": 10,
+       "weight": 16.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with EZ bar (chest to bench)"
+    },
+    {
+     "exercise": "Skull Crusher",
+     "groups": [
+      {
+       "reps": 10,
+       "weight": 16.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with EZ bar (chest to bench)"
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "reps": 8,
+       "weight": 16.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with EZ bar (chest to bench)"
+    },
+    {
+     "exercise": "Ring Dip",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 4,
+       "reps": 6
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 26.0,
+       "sets": 4,
+       "reps": 7
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dumbbell Bench Press",
+     "groups": [
+      {
+       "weight": 28.0,
+       "sets": 4,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-07-01",
+   "title": "Home Gym",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "EZ Bar Curl",
+     "groups": [
+      {
+       "weight": 30.0,
+       "sets": 4,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lat Pulldown",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 4,
+       "reps": 9
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Pull-up",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 4,
+       "reps": 7
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Chin-up",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 4,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-07-03",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Leg Curl",
+     "groups": [
+      {
+       "weight": 35.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Back Extension",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Side Back Extension",
+     "groups": [
+      {
+       "weight": 5.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Step-up",
+     "groups": [
+      {
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hanging Leg Raise",
+     "groups": [
+      {
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Kettlebell Swing",
+     "groups": [
+      {
+       "weight": 24.0,
+       "sets": 3,
+       "reps": 12
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-07-04",
+   "title": "Upper Push",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Front Raise",
+     "groups": [
+      {
+       "reps": 6,
+       "weight": 16.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with barbell (chest to bench)"
+    },
+    {
+     "exercise": "Upright Row",
+     "groups": [
+      {
+       "reps": 12,
+       "weight": 16.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with barbell (chest to bench)"
+    },
+    {
+     "exercise": "Skull Crusher",
+     "groups": [
+      {
+       "reps": 8,
+       "weight": 16.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with barbell (chest to bench)"
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "reps": 5,
+       "weight": 16.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with barbell (chest to bench)"
+    },
+    {
+     "exercise": "Pec Fly Machine",
+     "groups": [
+      {
+       "weight": 93.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Rear Delt Fly",
+     "groups": [
+      {
+       "weight": 66.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "weight": 35.0,
+       "sets": 3,
+       "reps": 6
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 45.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-07-08",
+   "title": "Upper Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 70.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Pull-up",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 3,
+       "reps": 6
+      }
+     ],
+     "note": "6-7 reps"
+    },
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "weight": 35.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dumbbell Bench Press",
+     "groups": [
+      {
+       "weight": 30.0,
+       "sets": 3,
+       "reps": 6
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [],
+     "note": ""
+    },
+    {
+     "exercise": "Dumbbell Curl",
+     "groups": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-07-13",
+   "title": "Upper Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Chest Press Machine",
+     "groups": [
+      {
+       "weight": 40.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Front Raise",
+     "groups": [
+      {
+       "reps": 8,
+       "weight": 20.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with barbell"
+    },
+    {
+     "exercise": "Upright Row",
+     "groups": [
+      {
+       "reps": 12,
+       "weight": 20.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with barbell"
+    },
+    {
+     "exercise": "Skull Crusher",
+     "groups": [
+      {
+       "reps": 8,
+       "weight": 20.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with barbell"
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "reps": 8,
+       "weight": 20.0,
+       "sets": 4
+      }
+     ],
+     "note": "Superset with barbell"
+    },
+    {
+     "exercise": "Supported Curl",
+     "groups": [
+      {
+       "weight": 16.0,
+       "sets": 3,
+       "reps": 16
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Seated Cable Row",
+     "groups": [
+      {
+       "weight": 77.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lat Pulldown",
+     "groups": [
+      {
+       "weight": 130.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-07-16",
+   "title": "Upper Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Pull-up",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "weight": 40.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Back Extension",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Straight-Arm Pulldown",
+     "groups": [
+      {
+       "weight": 45.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Supported Curl",
+     "groups": [
+      {
+       "weight": 16.0,
+       "sets": 3,
+       "reps": 6
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Single-Arm Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 14.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-08-06",
+   "title": "Full Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Chin-up",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Pull-up",
+     "groups": [
+      {
+       "weight": 25.0,
+       "sets": 3,
+       "reps": 4
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hanging Leg Raise",
+     "groups": [
+      {
+       "sets": 2,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Back Extension",
+     "groups": [
+      {
+       "sets": 2,
+       "reps": 15
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Single-Arm Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 27.0,
+       "sets": 3,
+       "reps": 6
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Straight-Arm Pulldown",
+     "groups": [
+      {
+       "weight": 36.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-08-07",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Good Morning",
+     "groups": [
+      {
+       "weight": 22.5,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Kettlebell Swing",
+     "groups": [
+      {
+       "weight": 24.0,
+       "sets": 3,
+       "reps": 15
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hip Adduction",
+     "groups": [
+      {
+       "weight": 45.0,
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hip Abduction",
+     "groups": [
+      {
+       "weight": 52.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-08-09",
+   "title": "Upper Push",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "weight": 40.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 22.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Pec Fly Machine",
+     "groups": [
+      {
+       "weight": 100.0,
+       "sets": 3,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lateral Raise",
+     "groups": [
+      {
+       "weight": 14.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Skull Crusher",
+     "groups": [],
+     "note": ""
+    },
+    {
+     "exercise": "Supported Curl",
+     "groups": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-08-12",
+   "title": "Full Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Chin-up",
+     "groups": [
+      {
+       "weight": 25.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Pull-up",
+     "groups": [
+      {
+       "weight": 25.0,
+       "sets": 3,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hanging Leg Raise",
+     "groups": [
+      {
+       "sets": 3,
+       "reps": 12
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Back Extension",
+     "groups": [
+      {
+       "weight": 25.0,
+       "sets": 2,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Single-Arm Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 27.0,
+       "sets": 3,
+       "reps": 6
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Straight-Arm Pulldown",
+     "groups": [
+      {
+       "weight": 41.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 60.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-08-14",
+   "title": "Lower Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Leg Curl",
+     "groups": [
+      {
+       "weight": 32.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Hip Thrust",
+     "groups": [
+      {
+       "weight": 110.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Romanian Deadlift",
+     "groups": [
+      {
+       "weight": 50.0,
+       "sets": 2,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Front Squat",
+     "groups": [
+      {
+       "weight": 50.0,
+       "sets": 3,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Leg Extension",
+     "groups": [
+      {
+       "weight": 25.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-08-16",
+   "title": "Upper Push",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "weight": 45.0,
+       "sets": 3,
+       "reps": 4
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 24.0,
+       "sets": 3,
+       "reps": 7
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Rear Delt Fly",
+     "groups": [
+      {
+       "weight": 66.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Pec Fly Machine",
+     "groups": [
+      {
+       "weight": 100.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lateral Raise",
+     "groups": [
+      {
+       "weight": 14.0,
+       "sets": 3,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Skull Crusher",
+     "groups": [
+      {
+       "weight": 16.0,
+       "sets": 3,
+       "reps": 6
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-09-07",
+   "title": "Full Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Plyometrics",
+     "groups": [
+      {
+       "sets": 3,
+       "reps": 20
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Knee Tuck Jump",
+     "groups": [
+      {
+       "sets": 3,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Squat",
+     "groups": [
+      {
+       "weight": 50,
+       "sets": 6,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 22.5,
+       "sets": 6,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dumbbell Bench Press",
+     "groups": [
+      {
+       "weight": 26.0,
+       "sets": 2,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Scapula Push-up",
+     "groups": [
+      {
+       "sets": 2,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dumbbell RDL",
+     "groups": [
+      {
+       "weight": 26.0,
+       "sets": 2,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lateral Raise",
+     "groups": [
+      {
+       "weight": 14.0,
+       "sets": 2,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Katana Pull",
+     "groups": [
+      {
+       "weight": 27.0,
+       "sets": 2,
+       "reps": 6
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Curl",
+     "groups": [
+      {
+       "weight": 27.0,
+       "sets": 2,
+       "reps": 9
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-09-09",
+   "title": "Full Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Deadlift",
+     "groups": [
+      {
+       "weight": 50.0,
+       "sets": 6,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Chin-up",
+     "groups": [
+      {
+       "weight": 15.0,
+       "sets": 6,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Reverse Deficit Lunge",
+     "groups": [
+      {
+       "weight": 30.0,
+       "sets": 2,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Copenhagen Plank",
+     "groups": [
+      {
+       "seconds": 20,
+       "sets": 2
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Pullover Skull Crusher",
+     "groups": [
+      {
+       "weight": 12.5,
+       "sets": 2,
+       "reps": 7
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 60.0,
+       "sets": 2,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Plate Halo",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 2,
+       "reps": 15
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-09-12",
+   "title": "Full Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Turkish Get-up",
+     "groups": [
+      {
+       "weight": 5.0,
+       "sets": 3,
+       "reps": 5
+      }
+     ],
+     "note": "each side"
+    },
+    {
+     "exercise": "Wide Deadlift",
+     "groups": [
+      {
+       "weight": 60.0,
+       "sets": 6,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 60.0,
+       "sets": 6,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Step-up",
+     "groups": [
+      {
+       "weight": 17.5,
+       "sets": 5,
+       "reps": 15
+      }
+     ],
+     "note": "dumbells"
+    },
+    {
+     "exercise": "Handstand",
+     "groups": [],
+     "note": ""
+    },
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "weight": 30.0,
+       "sets": 2,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Good Morning",
+     "groups": [
+      {
+       "weight": 22.5,
+       "sets": 2,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-09-14",
+   "title": "Full Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 26.0,
+       "sets": 6,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Squat",
+     "groups": [
+      {
+       "weight": 60.0,
+       "sets": 6,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dumbbell Bench Press",
+     "groups": [
+      {
+       "weight": 28.0,
+       "sets": 1,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Scapula Push-up",
+     "groups": [
+      {
+       "sets": 1,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dumbbell RDL",
+     "groups": [
+      {
+       "weight": 28.0,
+       "sets": 1,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lateral Raise",
+     "groups": [
+      {
+       "weight": 16.3,
+       "sets": 2,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Katana Pull",
+     "groups": [
+      {
+       "weight": 27.0,
+       "sets": 2,
+       "reps": 7
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Curl",
+     "groups": [
+      {
+       "weight": 29.3,
+       "sets": 2,
+       "reps": 9
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-09-16",
+   "title": "Full Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Deadlift",
+     "groups": [
+      {
+       "weight": 60.0,
+       "sets": 6,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Chin-up",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 6,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Reverse Deficit Lunge",
+     "groups": [
+      {
+       "weight": 35.0,
+       "sets": 2,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Copenhagen Plank",
+     "groups": [
+      {
+       "seconds": 20,
+       "sets": 2
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Pullover Skull Crusher",
+     "groups": [
+      {
+       "weight": 15.0,
+       "sets": 2,
+       "reps": 7
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 70.0,
+       "sets": 2,
+       "reps": 6
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Plate Halo",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 2,
+       "reps": 15
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-09-21",
+   "title": "Full Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 28.0,
+       "sets": 6,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Squat",
+     "groups": [
+      {
+       "weight": 60.0,
+       "sets": 6,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dumbbell Bench Press",
+     "groups": [
+      {
+       "weight": 28.0,
+       "sets": 1,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Scapula Push-up",
+     "groups": [
+      {
+       "sets": 1,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dumbbell RDL",
+     "groups": [
+      {
+       "weight": 28.0,
+       "sets": 1,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lateral Raise",
+     "groups": [
+      {
+       "weight": 16.3,
+       "sets": 2,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Katana Pull",
+     "groups": [
+      {
+       "weight": 27.0,
+       "sets": 2,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Curl",
+     "groups": [
+      {
+       "weight": 32.0,
+       "sets": 2,
+       "reps": 9
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-09-24",
+   "title": "Upper Pull",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Deadlift",
+     "groups": [
+      {
+       "weight": 60.0,
+       "sets": 6,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Chin-up",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 6,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Pullover Skull Crusher",
+     "groups": [
+      {
+       "weight": 15.0,
+       "sets": 2,
+       "reps": 7
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 70.0,
+       "sets": 2,
+       "reps": 6
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Plate Halo",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 2,
+       "reps": 15
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-09-27",
+   "title": "Full Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Turkish Get-up",
+     "groups": [
+      {
+       "weight": 7.5,
+       "sets": 3,
+       "reps": 5
+      }
+     ],
+     "note": "each side"
+    },
+    {
+     "exercise": "Wide Deadlift",
+     "groups": [
+      {
+       "weight": 60.0,
+       "sets": 6,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 60.0,
+       "sets": 6,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dip",
+     "groups": [
+      {
+       "weight": 35.0,
+       "sets": 2,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Good Morning",
+     "groups": [
+      {
+       "weight": 22.5,
+       "sets": 2,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Supported Curl",
+     "groups": [
+      {
+       "weight": 16.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Handstand",
+     "groups": [],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-09-29",
+   "title": "Full Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 28.0,
+       "sets": 6,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Squat",
+     "groups": [
+      {
+       "weight": 65.0,
+       "sets": 6,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dumbbell Bench Press",
+     "groups": [
+      {
+       "weight": 28.0,
+       "sets": 1,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Scapula Push-up",
+     "groups": [
+      {
+       "sets": 1,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Dumbbell RDL",
+     "groups": [
+      {
+       "weight": 28.0,
+       "sets": 1,
+       "reps": 10
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lateral Raise",
+     "groups": [
+      {
+       "weight": 18.0,
+       "sets": 2,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Katana Pull",
+     "groups": [
+      {
+       "weight": 29.3,
+       "sets": 2,
+       "reps": 8
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cable Curl",
+     "groups": [
+      {
+       "weight": 34.3,
+       "sets": 2,
+       "reps": 7
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-10-02",
+   "title": "Upper Pull",
+   "notes": "week 4, day 2.",
+   "entries": [
+    {
+     "exercise": "Deadlift",
+     "groups": [
+      {
+       "weight": 60.0,
+       "sets": 6,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Chin-up",
+     "groups": [
+      {
+       "weight": 22.5,
+       "sets": 6,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Lunge",
+     "groups": [
+      {
+       "weight": 40.0,
+       "sets": 2,
+       "reps": 6
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Pullover Skull Crusher",
+     "groups": [
+      {
+       "weight": 15.0,
+       "sets": 2,
+       "reps": 7
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Barbell Row",
+     "groups": [
+      {
+       "weight": 70.0,
+       "sets": 2,
+       "reps": 6
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Plate Halo",
+     "groups": [
+      {
+       "weight": 20.0,
+       "sets": 2,
+       "reps": 15
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-10-06",
+   "title": "Phase 2 Day 1",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Squat",
+     "groups": [
+      {
+       "weight": 70.0,
+       "sets": 1
+      }
+     ],
+     "note": "max"
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 28.0,
+       "sets": 1
+      }
+     ],
+     "note": "max"
+    },
+    {
+     "exercise": "Dumbbell Bench Press",
+     "groups": [
+      {
+       "weight": 30.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Romanian Deadlift",
+     "groups": [
+      {
+       "weight": 30.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Pike Pulse",
+     "groups": [],
+     "note": ""
+    },
+    {
+     "exercise": "Face Pull",
+     "groups": [
+      {
+       "weight": 32.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Incline Rope Curl",
+     "groups": [
+      {
+       "weight": 32.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cross Triceps Extension",
+     "groups": [
+      {
+       "weight": 27.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-10-09",
+   "title": "Full Body",
+   "notes": "",
+   "entries": [
+    {
+     "exercise": "Deadlift",
+     "groups": [
+      {
+       "weight": 60.0,
+       "sets": 6,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Chin-up",
+     "groups": [
+      {
+       "weight": 25.0,
+       "sets": 3,
+       "reps": 5
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Bulgarian Split Squat",
+     "groups": [
+      {
+       "weight": 15.0,
+       "sets": 2,
+       "reps": 8
+      }
+     ],
+     "note": "dumbells"
+    },
+    {
+     "exercise": "Copenhagen Plank",
+     "groups": [
+      {
+       "seconds": 20,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Seated Cable Row",
+     "groups": [
+      {
+       "weight": 73.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "groups": [
+      {
+       "weight": 27.2,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": "60 lbs on the machine"
+    },
+    {
+     "exercise": "Lateral Raise",
+     "groups": [
+      {
+       "weight": 9.1,
+       "reps": 7,
+       "sets": 1
+      }
+     ],
+     "note": "20 lbs on the machine"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-12",
+   "title": "Full Body",
+   "notes": "Phase 2,week 2, day 1.",
+   "entries": [
+    {
+     "exercise": "Squat",
+     "groups": [
+      {
+       "weight": 70.0,
+       "sets": 1
+      }
+     ],
+     "note": "max"
+    },
+    {
+     "exercise": "Shoulder Press",
+     "groups": [
+      {
+       "weight": 28.0,
+       "sets": 1
+      }
+     ],
+     "note": "max"
+    },
+    {
+     "exercise": "Dumbbell Bench Press",
+     "groups": [
+      {
+       "weight": 30.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Romanian Deadlift",
+     "groups": [
+      {
+       "weight": 30.0,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Pike Pulse",
+     "groups": [],
+     "note": ""
+    },
+    {
+     "exercise": "Face Pull",
+     "groups": [
+      {
+       "weight": 32.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Incline Rope Curl",
+     "groups": [
+      {
+       "weight": 32.0,
+       "reps": 8,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    },
+    {
+     "exercise": "Cross Triceps Extension",
+     "groups": [
+      {
+       "weight": 27.0,
+       "reps": 10,
+       "sets": 1
+      }
+     ],
+     "note": ""
+    }
+   ]
+  }
+ ]
+}
