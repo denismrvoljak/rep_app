@@ -39,6 +39,7 @@ struct StatTile: View {
             Text(value)
                 .font(.title3.weight(.semibold))
                 .monospacedDigit()
+                .contentTransition(.numericText())
                 .lineLimit(1)
                 .minimumScaleFactor(0.6)
             if let detail {
@@ -78,13 +79,49 @@ struct Card<Content: View>: View {
 }
 
 struct PRBadge: View {
+    @State private var popped = false
+
     var body: some View {
         Text("PR")
             .font(.caption2.weight(.heavy))
             .padding(.horizontal, 6)
             .padding(.vertical, 2)
             .foregroundStyle(.white)
-            .background(Color.accentColor, in: Capsule())
+            .background(Color.accentColor.gradient, in: Capsule())
+            .shadow(color: Color.accentColor.opacity(0.45), radius: popped ? 4 : 0)
+            .scaleEffect(popped ? 1 : 0.6)
+            .onAppear {
+                withAnimation(.spring(response: 0.35, dampingFraction: 0.55).delay(0.15)) { popped = true }
+            }
+    }
+}
+
+/// Springy press feedback for tappable cards and rows.
+struct PressableStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .scaleEffect(configuration.isPressed ? 0.97 : 1)
+            .opacity(configuration.isPressed ? 0.85 : 1)
+            .animation(.spring(response: 0.25, dampingFraction: 0.7), value: configuration.isPressed)
+    }
+}
+
+extension View {
+    /// Cards ease in slightly as they scroll on and off screen.
+    func scrollFade() -> some View {
+        scrollTransition(.interactive, axis: .vertical) { content, phase in
+            content
+                .opacity(phase.isIdentity ? 1 : 0.5)
+                .scaleEffect(phase.isIdentity ? 1 : 0.96)
+                .blur(radius: phase.isIdentity ? 0 : 1.5)
+        }
+    }
+
+    /// Fades and lifts a view in when it first appears; `index` staggers lists.
+    func appearIn(_ appeared: Bool, index: Int = 0) -> some View {
+        opacity(appeared ? 1 : 0)
+            .offset(y: appeared ? 0 : 12)
+            .animation(.spring(response: 0.5, dampingFraction: 0.85).delay(Double(index) * 0.05), value: appeared)
     }
 }
 

@@ -11,6 +11,7 @@ struct WorkoutDetailView: View {
     @State private var editing = false
     @State private var repeated: Workout?
     @State private var confirmDelete = false
+    @State private var appeared = false
 
     private var prCount: Int { workout.entries.filter(Analytics.isWeightPR).count }
 
@@ -100,6 +101,7 @@ struct WorkoutDetailView: View {
         }
         .listStyle(.insetGrouped)
         .navigationBarTitleDisplayMode(.inline)
+        .onAppear { appeared = true }
         .toolbar {
             ToolbarItemGroup(placement: .primaryAction) {
                 ShareLink(item: Exporter.markdown(for: workout)) {
@@ -147,13 +149,19 @@ struct WorkoutDetailView: View {
         let columns = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
         return LazyVGrid(columns: columns, spacing: 10) {
             StatTile(title: "Volume", value: workout.volume > 0 ? Fmt.volume(workout.volume) : "—")
+                .appearIn(appeared, index: 0)
             StatTile(title: "Sets", value: "\(workout.setCount)", detail: workout.totalReps > 0 ? "\(workout.totalReps) reps" : nil)
+                .appearIn(appeared, index: 1)
             StatTile(title: "Exercises", value: "\(workout.entries.count)")
-            if let minutes = workout.durationMinutes {
-                StatTile(title: "Duration", value: "\(minutes) min")
-            } else {
-                StatTile(title: "Records", value: prCount > 0 ? "\(prCount) PR" : "—")
+                .appearIn(appeared, index: 2)
+            Group {
+                if let minutes = workout.durationMinutes {
+                    StatTile(title: "Duration", value: "\(minutes) min")
+                } else {
+                    StatTile(title: "Records", value: prCount > 0 ? "\(prCount) PR" : "—")
+                }
             }
+            .appearIn(appeared, index: 3)
         }
     }
 

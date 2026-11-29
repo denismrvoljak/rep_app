@@ -75,6 +75,7 @@ struct WorkoutEditorView: View {
             .confirmationDialog("Discard this workout?", isPresented: $confirmDiscard, titleVisibility: .visible) {
                 Button("Discard workout", role: .destructive) { discard() }
             }
+            .sensoryFeedback(.impact(weight: .medium), trigger: workout.entries.count)
             .sheet(isPresented: $showPicker) {
                 ExercisePickerView { exercise in
                     WorkoutFactory.add(exercise, to: workout, in: context)
@@ -139,8 +140,10 @@ private struct EntryEditorSection: View {
                 } label: {
                     Label("Add set", systemImage: "plus")
                         .font(.subheadline.weight(.medium))
+                        .symbolEffect(.bounce, value: entry.sets.count)
                 }
                 .buttonStyle(.borderless)
+                .sensoryFeedback(.increase, trigger: entry.sets.count)
                 Spacer()
                 TextField("Note", text: $entry.note)
                     .font(.subheadline)
@@ -232,6 +235,8 @@ private struct SetEditorRow: View {
                     Text("×\(set.setCount)")
                         .font(.body.weight(.semibold))
                         .monospacedDigit()
+                        .contentTransition(.numericText(value: Double(set.setCount)))
+                        .animation(.snappy, value: set.setCount)
                         .padding(.vertical, 6)
                         .frame(width: 48)
                         .background(Color.accentColor.opacity(0.12), in: RoundedRectangle(cornerRadius: 8, style: .continuous))
@@ -241,6 +246,7 @@ private struct SetEditorRow: View {
                 }
             }
             .buttonStyle(.borderless)
+            .sensoryFeedback(.selection, trigger: set.sets)
         }
         .padding(.vertical, 2)
     }

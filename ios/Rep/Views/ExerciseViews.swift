@@ -90,6 +90,7 @@ struct ExerciseDetailView: View {
     let exercise: Exercise
     @State private var metric: Metric = .topWeight
     @State private var editing = false
+    @State private var reveal: CGFloat = 0
 
     enum Metric: String, CaseIterable, Identifiable {
         case topWeight = "Top weight", e1rm = "Est. 1RM", volume = "Volume", duration = "Time", distance = "Distance"
@@ -220,7 +221,21 @@ struct ExerciseDetailView: View {
             }
         }
         .frame(height: 200)
+        // Draw the line in from left to right on appear and on every metric switch.
+        .mask(alignment: .leading) {
+            GeometryReader { geo in
+                Rectangle().frame(width: geo.size.width * reveal)
+            }
+        }
         .padding(.vertical, 8)
+        .onAppear { drawIn() }
+        .onChange(of: metric) { _, _ in drawIn() }
+        .sensoryFeedback(.selection, trigger: metric)
+    }
+
+    private func drawIn() {
+        reveal = 0
+        withAnimation(.easeOut(duration: 0.9)) { reveal = 1 }
     }
 
     private func statsGrid(_ history: [WorkoutEntry]) -> some View {

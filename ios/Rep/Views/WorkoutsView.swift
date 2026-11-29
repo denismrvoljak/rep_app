@@ -8,6 +8,7 @@ struct WorkoutsView: View {
     @State private var editing: Workout?
     @State private var search = ""
     @State private var importError: String?
+    @State private var created = 0
 
     var body: some View {
         NavigationStack {
@@ -23,6 +24,8 @@ struct WorkoutsView: View {
                 ToolbarItem(placement: .primaryAction) { newMenu }
             }
             .appDestinations()
+            .onChange(of: editing) { _, new in if new != nil { created += 1 } }
+            .sensoryFeedback(.success, trigger: created)
             .sheet(item: $editing) { workout in
                 WorkoutEditorView(workout: workout, isNew: true)
             }
@@ -141,6 +144,7 @@ struct WorkoutsView: View {
             Image(systemName: "plus.circle.fill")
                 .font(.title2)
                 .symbolRenderingMode(.hierarchical)
+                .symbolEffect(.bounce, value: created)
         } primaryAction: {
             editing = WorkoutFactory.newWorkout(in: context)
         }

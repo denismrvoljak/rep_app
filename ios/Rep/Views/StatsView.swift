@@ -6,6 +6,7 @@ struct StatsView: View {
     @Query(sort: \Workout.date) private var workouts: [Workout]
     @Query(sort: \Exercise.name) private var exercises: [Exercise]
     @State private var range: StatsRange = .sixMonths
+    @State private var appeared = false
 
     enum StatsRange: String, CaseIterable, Identifiable {
         case threeMonths = "3M", sixMonths = "6M", year = "1Y", all = "All"
@@ -54,19 +55,22 @@ struct StatsView: View {
                         }
                         .pickerStyle(.segmented)
 
-                        summary
-                        consistency
-                        weeklyChart
-                        split
-                        records
+                        summary.appearIn(appeared, index: 0)
+                        consistency.appearIn(appeared, index: 1).scrollFade()
+                        weeklyChart.appearIn(appeared, index: 2).scrollFade()
+                        split.appearIn(appeared, index: 3).scrollFade()
+                        records.appearIn(appeared, index: 4).scrollFade()
                     }
                     .padding(.horizontal, 16)
                     .padding(.bottom, 24)
+                    .animation(.snappy(duration: 0.35), value: range)
+                    .sensoryFeedback(.selection, trigger: range)
                 }
             }
             .background(Color(.systemGroupedBackground))
             .navigationTitle("Progress")
             .appDestinations()
+            .onAppear { appeared = true }
         }
     }
 
@@ -89,7 +93,7 @@ struct StatsView: View {
     private var consistency: some View {
         let days = Set(workouts.map { Calendar.current.startOfDay(for: $0.date) })
         return Card(title: "Consistency", trailing: "last \(min(weekCount, 26)) weeks") {
-            ActivityHeatmap(days: days, weeks: min(weekCount, 26))
+            ActivityHeatmap(days: days, weeks: min(weekCount, 26), appeared: appeared)
         }
     }
 
@@ -99,7 +103,7 @@ struct StatsView: View {
             Chart(buckets) { bucket in
                 BarMark(
                     x: .value("Week", bucket.start, unit: .weekOfYear),
-                    y: .value("Workouts", bucket.count)
+                    y: .value("Workouts", appeared ? bucket.count : 0)
                 )
                 .foregroundStyle(Color.accentColor.gradient)
                 .cornerRadius(3)
@@ -107,6 +111,8 @@ struct StatsView: View {
             .chartYAxis {
                 AxisMarks(position: .leading, values: .automatic(desiredCount: 3))
             }
+            .chartYScale(domain: 0...max(buckets.map(\.count).max() ?? 1, 1))
+            .animation(.spring(response: 0.7, dampingFraction: 0.8).delay(0.15), value: appeared)
             .frame(height: 150)
         }
     }
@@ -129,7 +135,8 @@ struct StatsView: View {
                             GeometryReader { geo in
                                 Capsule()
                                     .fill(share.category.color.gradient)
-                                    .frame(width: max(6, geo.size.width * CGFloat(share.sets) / CGFloat(total)))
+                                    .frame(width: appeared ? max(6, geo.size.width * CGFloat(share.sets) / CGFloat(total)) : 6)
+                                    .animation(.spring(response: 0.6, dampingFraction: 0.8).delay(0.25), value: appeared)
                             }
                             .frame(height: 8)
                             Text("\(share.sets)")
@@ -179,7 +186,7 @@ struct StatsView: View {
                         .padding(.vertical, 8)
                         .contentShape(Rectangle())
                     }
-                    .buttonStyle(.plain)
+                    .buttonStyle(PressableStyle())
                     if record.id != top.last?.id {
                         Divider()
                     }
@@ -193,6 +200,7 @@ struct StatsView: View {
 struct ActivityHeatmap: View {
     let days: Set<Date>
     let weeks: Int
+    var appeared = true
 
     var body: some View {
         let cal = Calendar.current
@@ -208,6 +216,10 @@ struct ActivityHeatmap: View {
                         RoundedRectangle(cornerRadius: 2.5, style: .continuous)
                             .fill(color(for: day, today: today))
                             .aspectRatio(1, contentMode: .fit)
+                            .scaleEffect(appeared ? 1 : 0.3)
+                            .opacity(appeared ? 1 : 0)
+                            // ripple in from the left, one week at a time
+                            .animation(.spring(response: 0.4, dampingFraction: 0.7).delay(Double(week) * 0.018 + 0.1), value: appeared)
                     }
                 }
             }
